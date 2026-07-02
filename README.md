@@ -1,0 +1,2 @@
+# Vixx
+Learning coding 
